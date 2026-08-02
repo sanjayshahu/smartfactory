@@ -1,0 +1,13 @@
+class FakeRepository:
+
+    def find_all(self):
+
+        return [
+
+            Machine(
+                id=1,
+                name="Machine",
+                status="RUNNING",
+                temperature=40
+            )
+        ]

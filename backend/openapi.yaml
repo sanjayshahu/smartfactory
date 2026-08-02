@@ -1,0 +1,38 @@
+openapi: 3.0.3
+info:
+  title: Smart Factory API
+  version: 1.0.0
+
+paths:
+  /machines:
+    get:
+      summary: Get all machines
+      operationId: api.machine.get_machines
+      responses:
+        '200':
+          description: A list of machines
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Machine'
+
+components:
+  schemas:
+    Machine:
+      type: object
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        status:
+          type: string
+        temperature:
+          type: number
+      required:
+        - id
+        - name
+        - status
+        - temperature

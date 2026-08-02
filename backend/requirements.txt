@@ -1,0 +1,14 @@
+
+
+connexion[swagger-ui]==3.1.0
+Flask==3.0.3
+
+SQLAlchemy==2.0.36
+
+pytest==8.3.2
+
+pytest-mock==3.14.0
+
+connexion[flask]>=3.0.0
+
+uvicorn>=0.30.0
