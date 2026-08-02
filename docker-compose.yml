@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile   # point to this file
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./backend:/app                # optional: for live code reload
+      - ./factory.db:/app/factory.db  # persist SQLite file
